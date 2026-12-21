@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4-Quadrant AI Attitude Survey Example</title>
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <main class="container">
+    <header class="app-header">
+      <div class="lang-bar">
+        <label for="language-select" data-i18n="languageLabel">Language</label>
+        <select id="language-select" aria-label="Language"></select>
+      </div>
+      <h1 id="survey-title"></h1>
+      <p id="survey-subtitle" class="subtitle" data-i18n="subtitle"></p>
+    </header>
+
+    <div class="progress-wrapper" aria-live="polite">
+      <div class="progress-header">
+        <span id="progress-text">Answered: 0 / 20 (0%)</span>
+      </div>
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <div id="load-error" class="alert alert-error" hidden></div>
+
+    <form id="survey-form" novalidate>
+      <div class="label-input-group top-label-group">
+        <label for="point-label-input" data-i18n="pointLabel">Name (optional)</label>
+        <input type="text" id="point-label-input" data-i18n-placeholder="e.g., Attempt 1" maxlength="32">
+      </div>
+
+      <div class="scale-legend" id="scale-legend"></div>
+      <div id="questions-container" class="questions-list"></div>
+
+      <div id="validation-message" class="alert alert-warning" hidden></div>
+
+      <div class="form-actions">
+        <button type="submit" id="submit-btn" class="btn btn-primary" data-i18n="submitBtn">Calculate &amp; Submit</button>
+        <button type="button" id="reset-btn" class="btn btn-secondary" data-i18n="resetBtn">Reset Answers</button>
+      </div>
+    </form>
+
+    <section id="results-section" class="results-section" hidden>
+      <h2 data-i18n="resultsHeading">Results &amp; Map</h2>
+      <div id="latest-summary" class="result-banner"></div>
+
+      <div class="chart-toolbar">
+        <div class="chart-buttons">
+          <button type="button" id="remove-mode-btn" class="btn btn-toggle" aria-pressed="false">
+            Remove Points
+          </button>
+          <button type="button" id="clear-all-btn" class="btn btn-secondary" data-i18n="clearAllBtn">
+            Clear All
+          </button>
+        </div>
+      </div>
+
+      <p id="remove-mode-hint" class="mode-hint" data-i18n="removeHint" hidden>
+        Remove Mode is active: click any point on the chart (or its × button below) to delete it. Click "Remove Points" again or press Esc to exit.
+      </p>
+
+      <div class="canvas-wrapper">
+        <canvas id="quadrant-canvas" width="600" height="600"></canvas>
+      </div>
+
+      <ul id="points-legend" class="points-legend"></ul>
+    </section>
+  </main>
+
+  <script src="app.js?v=1"></script>
+</body>
+</html>

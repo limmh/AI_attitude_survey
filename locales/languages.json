@@ -1,0 +1,8 @@
+[
+  { "code": "en-us", "label": "English (US)" },
+  { "code": "en-gb", "label": "English (UK)" },
+  { "code": "zh-cn", "label": "简体中文" },
+  { "code": "zh",     "label": "繁體中文" },
+  { "code": "ms",    "label": "Bahasa Melayu" },
+  { "code": "id",    "label": "Bahasa Indonesia" }
+]

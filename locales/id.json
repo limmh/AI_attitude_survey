@@ -1,0 +1,202 @@
+{
+  "lang": "id",
+  "title": "Survei Sikap terhadap AI dengan menggunakan 4 Kuadran",
+  "ui": {
+    "subtitle": "Nilai dan petakan pandangan Anda terhadap kecerdasan buatan (AI).",
+    "languageLabel": "Bahasa",
+    "pointLabel": "Nama atau Label (opsional — default #1, #2, ...)",
+    "pointPlaceholder": "Nama kamu",
+    "statementHeader": "Pernyataan",
+    "answeredTemplate": "Terjawab: {answered} / {total} ({percent}%)",
+    "submitBtn": "Hitung",
+    "resetBtn": "Atur Ulang Jawaban",
+    "resultsHeading": "Hasil",
+    "removePointsBtn": "Hapus Titik",
+    "removePointsActiveBtn": "Hapus Titik (Aktif)",
+    "clearAllBtn": "Hapus Semua",
+    "removeHint": "Mode Hapus aktif: klik titik mana saja pada grafik (atau tombol × di bawah) untuk menghapusnya. Klik \"Hapus Titik\" lagi atau tekan Esc untuk keluar.",
+    "validationTemplate": "Harap jawab semua {total} pernyataan sebelum mengirim (tersisa {remaining} lagi).",
+    "latestResultPrefix": "Hasil Terbaru",
+    "selectedResultPrefix": "Hasil Terpilih",
+    "removePointTooltip": "Hapus {label}",
+    "loadError": "Tidak dapat memuat file bahasa survei. Jika dibuka secara lokal, jalankan folder ini melalui server HTTP lokal (mis., python3 -m http.server) atau GitHub Pages."
+  },
+  "scale": [
+    { "value": -2, "label": "Sangat Tidak Setuju" },
+    { "value": -1, "label": "Tidak Setuju" },
+    { "value": 0, "label": "Netral" },
+    { "value": 1, "label": "Setuju" },
+    { "value": 2, "label": "Sangat Setuju" }
+  ],
+  "axes": {
+    "X": {
+      "name": "Dukungan",
+      "negative": "Anti-AI",
+      "positive": "Pro-AI",
+      "min": -1.0,
+      "max": 1.0,
+      "levels": [
+        { "min": -1.00, "max": -0.75, "minInclusive": true,  "maxInclusive": false, "label": "sangat anti-AI" },
+        { "min": -0.75, "max": -0.50, "minInclusive": true,  "maxInclusive": false, "label": "anti-AI" },
+        { "min": -0.50, "max": -0.25, "minInclusive": true,  "maxInclusive": false, "label": "cukup anti-AI" },
+        { "min": -0.25, "max":  0.00, "minInclusive": true,  "maxInclusive": false, "label": "sedikit anti-AI" },
+        { "min":  0.00, "max":  0.00, "minInclusive": true,  "maxInclusive": true,  "label": "netral terhadap AI" },
+        { "min":  0.00, "max":  0.25, "minInclusive": false, "maxInclusive": true,  "label": "sedikit pro-AI" },
+        { "min":  0.25, "max":  0.50, "minInclusive": false, "maxInclusive": true,  "label": "cukup pro-AI" },
+        { "min":  0.50, "max":  0.75, "minInclusive": false, "maxInclusive": true,  "label": "pro-AI" },
+        { "min":  0.75, "max":  1.00, "minInclusive": false, "maxInclusive": true,  "label": "sangat pro-AI" }
+      ]
+    },
+    "Y": {
+      "name": "Ekspektasi Arah & Dampak",
+      "negative": "Pesimis AI",
+      "positive": "Optimis AI",
+      "min": -1.0,
+      "max": 1.0,
+      "levels": [
+        { "min": -1.00, "max": -0.75, "minInclusive": true,  "maxInclusive": false, "label": "sangat pesimis terhadap prospek AI" },
+        { "min": -0.75, "max": -0.50, "minInclusive": true,  "maxInclusive": false, "label": "pesimis terhadap prospek AI" },
+        { "min": -0.50, "max": -0.25, "minInclusive": true,  "maxInclusive": false, "label": "cukup pesimis terhadap prospek AI" },
+        { "min": -0.25, "max":  0.00, "minInclusive": true,  "maxInclusive": false, "label": "sedikit pesimis terhadap prospek AI" },
+        { "min":  0.00, "max":  0.00, "minInclusive": true,  "maxInclusive": true,  "label": "netral terhadap prospek AI" },
+        { "min":  0.00, "max":  0.25, "minInclusive": false, "maxInclusive": true,  "label": "sedikit optimis terhadap prospek AI" },
+        { "min":  0.25, "max":  0.50, "minInclusive": false, "maxInclusive": true,  "label": "cukup optimis terhadap prospek AI" },
+        { "min":  0.50, "max":  0.75, "minInclusive": false, "maxInclusive": true,  "label": "optimis terhadap prospek AI" },
+        { "min":  0.75, "max":  1.00, "minInclusive": false, "maxInclusive": true,  "label": "sangat optimis terhadap prospek AI" }
+      ]
+    }
+  },
+  "quadrants": [
+    { "id": "O", "name": "Titik Asal" },
+    { "id": "Q1", "name": "Kuadran 1" },
+    { "id": "Q1_Q2", "name": "Antara Kuadran 1 dan Kuadran 2" },
+    { "id": "Q2", "name": "Kuadran 2" },
+    { "id": "Q2_Q3", "name": "Antara Kuadran 2 dan Kuadran 3" },
+    { "id": "Q3", "name": "Kuadran 3" },
+    { "id": "Q3_Q4", "name": "Antara Kuadran 3 dan Kuadran 4" },
+    { "id": "Q4", "name": "Kuadran 4" },
+    { "id": "Q4_Q1", "name": "Antara Kuadran 1 dan Kuadran 4" }
+  ],
+  "questions": [
+    {
+      "id": "X1",
+      "axis": "X",
+      "reverse": false,
+      "text": "Saya bersedia menggunakan alat AI. Bila memungkinkan atau diizinkan, saya akan menggunakannya dalam kehidupan sehari-hari, pekerjaan, atau proyek saya."
+    },
+    {
+      "id": "Y3",
+      "axis": "Y",
+      "reverse": false,
+      "text": "AI akan melengkapi keahlian manusia dan menjadi bernilai dalam pekerjaan teknis maupun kreatif."
+    },
+    {
+      "id": "X3",
+      "axis": "X",
+      "reverse": true,
+      "text": "Saya lebih menikmati atau menghargai seni dan media karya manusia (iklan, lagu, film, dan lain-lain.) dibandingkan seni atau media buatan AI."
+    },
+    {
+      "id": "Y8",
+      "axis": "Y",
+      "reverse": true,
+      "text": "Media sintetis dan konten berkualitas rendah ('slop') buatan AI akan merusak kepercayaan terhadap informasi daring dan kreativitas manusia secara serius."
+    },
+    {
+      "id": "X6",
+      "axis": "X",
+      "reverse": false,
+      "text": "Alat AI membantu saya mempelajari bidang atau gagasan baru dengan lebih cepat dan mudah dibandingkan metode belajar tradisional."
+    },
+    {
+      "id": "Y1",
+      "axis": "Y",
+      "reverse": false,
+      "text": "Dalam satu dekade ke depan, AI akan menghasilkan terobosan besar dalam sains, kedokteran, dan standar hidup manusia."
+    },
+    {
+      "id": "X9",
+      "axis": "X",
+      "reverse": true,
+      "text": "Memeriksa dan memperbaiki kesalahan buatan AI biasanya membutuhkan lebih banyak tenaga daripada mengerjakannya sendiri."
+    },
+    {
+      "id": "Y6",
+      "axis": "Y",
+      "reverse": true,
+      "text": "AI dan robot akan menggantikan sebagian besar pekerjaan, termasuk kemungkinan pekerjaan kerah biru, di masa depan."
+    },
+    {
+      "id": "X2",
+      "axis": "X",
+      "reverse": false,
+      "text": "Saya percaya asisten AI meningkatkan produktivitas saya."
+    },
+    {
+      "id": "Y7",
+      "axis": "Y",
+      "reverse": false,
+      "text": "AI akan memberdayakan individu dan tim kecil untuk mencapai jauh lebih banyak hal."
+    },
+    {
+      "id": "X7",
+      "axis": "X",
+      "reverse": true,
+      "text": "Saya percaya bahwa bergantung pada asisten AI melemahkan kemampuan inti dan pemikiran mandiri saya."
+    },
+    {
+      "id": "Y4",
+      "axis": "Y",
+      "reverse": true,
+      "text": "Penerapan AI secara luas akan memicu masalah perangkat lunak yang serius, pergeseran lapangan kerja, atau ketidakstabilan sosial."
+    },
+    {
+      "id": "X4",
+      "axis": "X",
+      "reverse": false,
+      "text": "Saya merekomendasikan rekan kerja dan tim untuk mempelajari cara mengintegrasikan alat AI ke dalam alur kerja mereka."
+    },
+    {
+      "id": "Y9",
+      "axis": "Y",
+      "reverse": false,
+      "text": "Masyarakat dan institusi akan berhasil beradaptasi dengan disrupsi AI. Pekerjaan baru akan menggantikan pekerjaan lama tanpa gejolak sosial yang parah, seperti halnya listrik, mobil, komputer, dan internet."
+    },
+    {
+      "id": "X8",
+      "axis": "X",
+      "reverse": false,
+      "text": "Saya mendorong keluarga, kerabat, teman, dan/atau rekan kerja untuk menggunakan AI dan/atau membagikan prompt, alur kerja AI, atau temuan bermanfaat kepada mereka."
+    },
+    {
+      "id": "Y10",
+      "axis": "Y",
+      "reverse": true,
+      "text": "Pengembangan AI mutakhir bergerak terlalu cepat secara berbahaya tanpa pagar pengaman atau akuntabilitas yang memadai."
+    },
+    {
+      "id": "X5",
+      "axis": "X",
+      "reverse": false,
+      "text": "Organisasi sebaiknya mengadopsi \"large language model\"' (LLM) atau alat AI."
+    },
+    {
+      "id": "Y2",
+      "axis": "Y",
+      "reverse": true,
+      "text": "AI tingkat lanjut menimbulkan risiko bahaya besar atau hilangnya kendali manusia."
+    },
+    {
+      "id": "X10",
+      "axis": "X",
+      "reverse": false,
+      "text": "Kefasihan dalam mengarahkan dan mengaudit alat AI harus diajarkan sebagai keterampilan inti kepada pelajar dan karyawan baru."
+    },
+    {
+      "id": "Y5",
+      "axis": "Y",
+      "reverse": false,
+      "text": "Melihat arah perkembangan AI secara keseluruhan, saya merasa jauh lebih optimis daripada khawatir tentang masa depan."
+    }
+  ]
+}

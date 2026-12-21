@@ -1,0 +1,229 @@
+{
+  "lang": "en-us",
+  "title": "Survey of Attitude towards AI with 4-Quadrant Approach",
+  "ui": {
+    "subtitle": "Assess and map your perspective on artificial intelligence (AI).",
+    "languageLabel": "Language",
+    "pointLabel": "Name or Label (optional — defaults to #1, #2, ...)",
+    "pointPlaceholder": "Your name",
+    "statementHeader": "Statement",
+    "answeredTemplate": "Answered: {answered} / {total} ({percent}%)",
+    "submitBtn": "Calculate",
+    "resetBtn": "Reset Answers",
+    "resultsHeading": "Results",
+    "removePointsBtn": "Remove Points",
+    "removePointsActiveBtn": "Remove Points (Active)",
+    "clearAllBtn": "Clear All",
+    "removeHint": "Remove Mode is active: click any point on the chart (or its x button below) to delete it. Click \"Remove Points\" again or press Esc to exit.",
+    "validationTemplate": "Please answer all {total} statements before submitting ({remaining} remaining).",
+    "latestResultPrefix": "Latest Result",
+    "selectedResultPrefix": "Selected Result",
+    "removePointTooltip": "Remove {label}",
+    "loadError": "Unable to load survey language files. If opening locally, serve this folder via a local HTTP server (e.g., python3 -m http.server) or GitHub Pages."
+  },
+  "scale": [
+    { "value": -2, "label": "Strongly Disagree" },
+    { "value": -1, "label": "Disagree" },
+    { "value": 0, "label": "Neutral" },
+    { "value": 1, "label": "Agree" },
+    { "value": 2, "label": "Strongly Agree" }
+  ],
+  "axes": {
+    "X": {
+      "name": "Advocacy",
+      "negative": "Anti-AI",
+      "positive": "Pro-AI",
+      "min": -1.0,
+      "max": 1.0,
+      "levels": [
+        { "min": -1.00, "max": -0.75, "minInclusive": true,  "maxInclusive": false, "label": "very anti-AI" },
+        { "min": -0.75, "max": -0.50, "minInclusive": true,  "maxInclusive": false, "label": "anti-AI" },
+        { "min": -0.50, "max": -0.25, "minInclusive": true,  "maxInclusive": false, "label": "moderately anti-AI" },
+        { "min": -0.25, "max":  0.00, "minInclusive": true,  "maxInclusive": false, "label": "slightly anti-AI" },
+        { "min":  0.00, "max":  0.00, "minInclusive": true,  "maxInclusive": true,  "label": "neutral about AI" },
+        { "min":  0.00, "max":  0.25, "minInclusive": false, "maxInclusive": true,  "label": "slightly pro-AI" },
+        { "min":  0.25, "max":  0.50, "minInclusive": false, "maxInclusive": true,  "label": "moderately pro-AI" },
+        { "min":  0.50, "max":  0.75, "minInclusive": false, "maxInclusive": true,  "label": "pro-AI" },
+        { "min":  0.75, "max":  1.00, "minInclusive": false, "maxInclusive": true,  "label": "very pro-AI" }
+      ]
+    },
+    "Y": {
+      "name": "Outlook",
+      "negative": "AI Pessimists",
+      "positive": "AI Optimists",
+      "min": -1.0,
+      "max": 1.0,
+      "levels": [
+        { "min": -1.00, "max": -0.75, "minInclusive": true,  "maxInclusive": false, "label": "very pessimistic about AI outlook" },
+        { "min": -0.75, "max": -0.50, "minInclusive": true,  "maxInclusive": false, "label": "pessimistic about AI outlook" },
+        { "min": -0.50, "max": -0.25, "minInclusive": true,  "maxInclusive": false, "label": "moderately pessimistic about AI outlook" },
+        { "min": -0.25, "max":  0.00, "minInclusive": true,  "maxInclusive": false, "label": "slightly pessimistic about AI outlook" },
+        { "min":  0.00, "max":  0.00, "minInclusive": true,  "maxInclusive": true,  "label": "neutral about AI outlook" },
+        { "min":  0.00, "max":  0.25, "minInclusive": false, "maxInclusive": true,  "label": "slightly optimistic about AI outlook" },
+        { "min":  0.25, "max":  0.50, "minInclusive": false, "maxInclusive": true,  "label": "moderately optimistic about AI outlook" },
+        { "min":  0.50, "max":  0.75, "minInclusive": false, "maxInclusive": true,  "label": "optimistic about AI outlook" },
+        { "min":  0.75, "max":  1.00, "minInclusive": false, "maxInclusive": true,  "label": "very optimistic about AI outlook" }
+      ]
+    }
+  },
+  "quadrants": [
+    {
+      "id": "O",
+      "name": "Origin"
+    },
+    {
+      "id": "Q1",
+      "name": "Quadrant 1"
+    },
+    {
+      "id": "Q1_Q2",
+      "name": "Between Quadrant 1 and Quadrant 2"
+    },
+    {
+      "id": "Q2",
+      "name": "Quadrant 2"
+    },
+    {
+      "id": "Q2_Q3",
+      "name": "Between Quadrant 2 and Quadrant 3"
+    },
+    {
+      "id": "Q3",
+      "name": "Quadrant 3"
+    },
+    {
+      "id": "Q3_Q4",
+      "name": "Between Quadrant 3 and Quadrant 4"
+    },
+    {
+      "id": "Q4",
+      "name": "Quadrant 4"
+    },
+    {
+      "id": "Q4_Q1",
+      "name": "Between Quadrant 1 and Quadrant 4"
+    }
+  ],
+  "questions": [
+    {
+      "id": "X1",
+      "axis": "X",
+      "reverse": false,
+      "text": "I am willing to use AI tools. Whenever possible or allowed, I will use them in my daily life, work or projects."
+    },
+    {
+      "id": "Y3",
+      "axis": "Y",
+      "reverse": false,
+      "text": "AI will complement human expertise and become valuable in technical and creative work."
+    },
+    {
+      "id": "X3",
+      "axis": "X",
+      "reverse": true,
+      "text": "I enjoy or value human-created art or media (ads, songs, movies, etc.) more than AI-generated art or media."
+    },
+    {
+      "id": "Y8",
+      "axis": "Y",
+      "reverse": true,
+      "text": "AI-generated synthetic media and 'slop' will severely degrade trust in online information and human creativity."
+    },
+    {
+      "id": "X6",
+      "axis": "X",
+      "reverse": false,
+      "text": "AI tools help me explore unfamiliar domains or ideas faster and more easily than traditional learning approaches."
+    },
+    {
+      "id": "Y1",
+      "axis": "Y",
+      "reverse": false,
+      "text": "Over the next decade, AI will deliver major net breakthroughs in science, medicine, and human living standards."
+    },
+    {
+      "id": "X9",
+      "axis": "X",
+      "reverse": true,
+      "text": "Checking and fixing AI-generated mistakes usually takes more effort than doing the work myself."
+    },
+    {
+      "id": "Y6",
+      "axis": "Y",
+      "reverse": true,
+      "text": "AI and robots will replace most jobs, possibly including blue-collar jobs, in the future."
+    },
+    {
+      "id": "X2",
+      "axis": "X",
+      "reverse": false,
+      "text": "I believe AI assistants improve my productivity."
+    },
+    {
+      "id": "Y7",
+      "axis": "Y",
+      "reverse": false,
+      "text": "AI will empower individuals and small teams to achieve far more on their own."
+    },
+    {
+      "id": "X7",
+      "axis": "X",
+      "reverse": true,
+      "text": "I believe that relying on AI assistants weakens my core abilities and independent thinking."
+    },
+    {
+      "id": "Y4",
+      "axis": "Y",
+      "reverse": true,
+      "text": "Widespread AI deployment will trigger severe software issues, economic displacement, or societal instability."
+    },
+    {
+      "id": "X4",
+      "axis": "X",
+      "reverse": false,
+      "text": "I recommend that peers and teams learn how to integrate AI tools into their workflows."
+    },
+    {
+      "id": "Y9",
+      "axis": "Y",
+      "reverse": false,
+      "text": "Society and institutions will successfully adapt to AI disruption. New jobs may or will replace old ones without severe social unrest, much like with electricity, automobiles, computing, and the internet."
+    },
+    {
+      "id": "X8",
+      "axis": "X",
+      "reverse": false,
+      "text": "I encourage my family, relatives, friends and/or colleagues to use AI and/or I share useful prompts, AI workflows, or discoveries with them."
+    },
+    {
+      "id": "Y10",
+      "axis": "Y",
+      "reverse": true,
+      "text": "Frontier AI development is moving dangerously fast without adequate safety guardrails or accountability."
+    },
+    {
+      "id": "X5",
+      "axis": "X",
+      "reverse": false,
+      "text": "Organisations should adopt large language models (LLMs) or AI tools."
+    },
+    {
+      "id": "Y2",
+      "axis": "Y",
+      "reverse": true,
+      "text": "Advanced AI poses a severe risk of catastrophic harm or loss of human control."
+    },
+    {
+      "id": "X10",
+      "axis": "X",
+      "reverse": false,
+      "text": "Fluency in directing and auditing AI tools should be taught as a core skill to students and junior hires."
+    },
+    {
+      "id": "Y5",
+      "axis": "Y",
+      "reverse": false,
+      "text": "Looking at the overall trajectory of AI, I feel more optimistic than worried about the future."
+    }
+  ]
+}

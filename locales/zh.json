@@ -1,0 +1,202 @@
+{
+  "lang": "zh",
+  "title": "四象限人工智能態度調查",
+  "ui": {
+    "subtitle": "評估並繪製您對人工智能的看法。",
+    "languageLabel": "語言",
+    "pointLabel": "名稱或標籤（選填 — 預設為 #1, #2, ...）",
+    "pointPlaceholder": "您的名字",
+    "statementHeader": "陳述",
+    "answeredTemplate": "已回答：{answered} / {total} ({percent}%)",
+    "submitBtn": "計算",
+    "resetBtn": "重設答案",
+    "resultsHeading": "結果",
+    "removePointsBtn": "移除點",
+    "removePointsActiveBtn": "移除點（啟用中）",
+    "clearAllBtn": "全部清除",
+    "removeHint": "移除模式已啟用：點擊圖表上的任意點（或下方對應的 × 按鈕）即可刪除。再次點擊「移除點」或按Esc鍵退出。",
+    "validationTemplate": "提交前請回答全部{total} 題（還剩{remaining}題）。",
+    "latestResultPrefix": "最新結果",
+    "selectedResultPrefix": "已選結果",
+    "removePointTooltip": "移除{label}",
+    "loadError": "無法載入語言檔案。若在本地開啟，請透過本地HTTP伺服器（例如 python3 -m http.server或GitHub Pages執行。"
+  },
+  "scale": [
+    { "value": -2, "label": "非常不同意" },
+    { "value": -1, "label": "不同意" },
+    { "value": 0, "label": "中立" },
+    { "value": 1, "label": "同意" },
+    { "value": 2, "label": "非常同意" }
+  ],
+  "axes": {
+    "X": {
+      "name": "支持度",
+      "negative": "反AI",
+      "positive": "親AI",
+      "min": -1.0,
+      "max": 1.0,
+      "levels": [
+        { "min": -1.00, "max": -0.75, "minInclusive": true,  "maxInclusive": false, "label": "非常反對AI" },
+        { "min": -0.75, "max": -0.50, "minInclusive": true,  "maxInclusive": false, "label": "反對AI" },
+        { "min": -0.50, "max": -0.25, "minInclusive": true,  "maxInclusive": false, "label": "中度反對AI" },
+        { "min": -0.25, "max":  0.00, "minInclusive": true,  "maxInclusive": false, "label": "略微反對AI" },
+        { "min":  0.00, "max":  0.00, "minInclusive": true,  "maxInclusive": true,  "label": "對AI持中立態度" },
+        { "min":  0.00, "max":  0.25, "minInclusive": false, "maxInclusive": true,  "label": "略微支持AI" },
+        { "min":  0.25, "max":  0.50, "minInclusive": false, "maxInclusive": true,  "label": "中度支持AI" },
+        { "min":  0.50, "max":  0.75, "minInclusive": false, "maxInclusive": true,  "label": "支持AI" },
+        { "min":  0.75, "max":  1.00, "minInclusive": false, "maxInclusive": true,  "label": "非常支持AI" }
+      ]
+    },
+    "Y": {
+      "name": "樂觀度",
+      "negative": "AI悲觀派",
+      "positive": "AI樂觀派",
+      "min": -1.0,
+      "max": 1.0,
+      "levels": [
+        { "min": -1.00, "max": -0.75, "minInclusive": true,  "maxInclusive": false, "label": "對AI前景非常悲觀" },
+        { "min": -0.75, "max": -0.50, "minInclusive": true,  "maxInclusive": false, "label": "對AI前景悲觀" },
+        { "min": -0.50, "max": -0.25, "minInclusive": true,  "maxInclusive": false, "label": "對AI前景中度悲觀" },
+        { "min": -0.25, "max":  0.00, "minInclusive": true,  "maxInclusive": false, "label": "對AI前景略微悲觀" },
+        { "min":  0.00, "max":  0.00, "minInclusive": true,  "maxInclusive": true,  "label": "對AI前景持中立態度" },
+        { "min":  0.00, "max":  0.25, "minInclusive": false, "maxInclusive": true,  "label": "對AI前景略微樂觀" },
+        { "min":  0.25, "max":  0.50, "minInclusive": false, "maxInclusive": true,  "label": "對AI前景中度樂觀" },
+        { "min":  0.50, "max":  0.75, "minInclusive": false, "maxInclusive": true,  "label": "對AI前景樂觀" },
+        { "min":  0.75, "max":  1.00, "minInclusive": false, "maxInclusive": true,  "label": "對AI前景非常樂觀" }
+      ]
+    }
+  },
+  "quadrants": [
+    { "id": "O", "name": "原點" },
+    { "id": "Q1", "name": "第一象限" },
+    { "id": "Q1_Q2", "name": "第一象限與第二象限之間" },
+    { "id": "Q2", "name": "第二象限" },
+    { "id": "Q2_Q3", "name": "第二象限與第三象限之間" },
+    { "id": "Q3", "name": "第三象限" },
+    { "id": "Q3_Q4", "name": "第三象限與第四象限之間" },
+    { "id": "Q4", "name": "第四象限" },
+    { "id": "Q4_Q1", "name": "第一象限與第四象限之間" }
+  ],
+  "questions": [
+    {
+      "id": "X1",
+      "axis": "X",
+      "reverse": false,
+      "text": "我願意使用AI工具。只要條件允許或可行，我會在日常生活、工作或專案中使用它們。"
+    },
+    {
+      "id": "Y3",
+      "axis": "Y",
+      "reverse": false,
+      "text": "AI將與人類的專業能力互補，並在技術與創意工作中發揮重要價值。"
+    },
+    {
+      "id": "X3",
+      "axis": "X",
+      "reverse": true,
+      "text": "比起AI生成的藝術或媒體作品，我更欣賞或重視人類創作的藝術與媒體作品（如廣告、歌曲、電影等）。"
+    },
+    {
+      "id": "Y8",
+      "axis": "Y",
+      "reverse": true,
+      "text": "AI生成的合成媒體與低品質內容（「AI垃圾」）將嚴重削弱人們對網路資訊與人類創造力的信任。"
+    },
+    {
+      "id": "X6",
+      "axis": "X",
+      "reverse": false,
+      "text": "與傳統學習方式相比，AI工具能幫助我更快、更輕鬆地探索不熟悉的領域或概念。"
+    },
+    {
+      "id": "Y1",
+      "axis": "Y",
+      "reverse": false,
+      "text": "在未來十年內，AI將在科學、醫學與人類生活水準方面帶來重大的突破。"
+    },
+    {
+      "id": "X9",
+      "axis": "X",
+      "reverse": true,
+      "text": "檢查並修正AI生成的錯誤，通常比我自己動手完成工作還更費力。"
+    },
+    {
+      "id": "Y6",
+      "axis": "Y",
+      "reverse": true,
+      "text": "未來人工智能與機器人將會取代大多數工作，甚至可能包括藍領工作。"
+    },
+    {
+      "id": "X2",
+      "axis": "X",
+      "reverse": false,
+      "text": "我認為AI助手能提高我的工作效率。"
+    },
+    {
+      "id": "Y7",
+      "axis": "Y",
+      "reverse": false,
+      "text": "AI將使個人與小型團隊成就更多事情。"
+    },
+    {
+      "id": "X7",
+      "axis": "X",
+      "reverse": true,
+      "text": "我認為依賴AI助手會削弱我的核心能力與獨立思考能力。"
+    },
+    {
+      "id": "Y4",
+      "axis": "Y",
+      "reverse": true,
+      "text": "AI的廣泛部署將引發嚴重的軟體問題、經濟衝擊或社會不穩定。"
+    },
+    {
+      "id": "X4",
+      "axis": "X",
+      "reverse": false,
+      "text": "我建議同行與團隊學習如何將AI工具整合到他們的工作流程中。"
+    },
+    {
+      "id": "Y9",
+      "axis": "Y",
+      "reverse": false,
+      "text": "社會與體制將成功適應AI帶來的變革。新工作將會取代舊工作而不會引發嚴重的社會動盪，就像過去電力、汽車、電腦與網際網路的普及一樣。"
+    },
+    {
+      "id": "X8",
+      "axis": "X",
+      "reverse": false,
+      "text": "我鼓勵家人、親戚、朋友或同事使用AI，並且／或者會與他們分享實用的提示詞、AI 工作流程或新發現。"
+    },
+    {
+      "id": "Y10",
+      "axis": "Y",
+      "reverse": true,
+      "text": "前沿AI的發展速度過於危險，缺乏足夠的安全護欄與問責機制。"
+    },
+    {
+      "id": "X5",
+      "axis": "X",
+      "reverse": false,
+      "text": "組織與機構應該採用大型語言模型（LLM）或AI工具。"
+    },
+    {
+      "id": "Y2",
+      "axis": "Y",
+      "reverse": true,
+      "text": "先進的AI將構成嚴重的災難性危害或人類對AI失控的風險。"
+    },
+    {
+      "id": "X10",
+      "axis": "X",
+      "reverse": false,
+      "text": "指導與審核AI工具的能力應該作為一項核心技能教授給學生與初級員工。"
+    },
+    {
+      "id": "Y5",
+      "axis": "Y",
+      "reverse": false,
+      "text": "縱觀AI的整體發展軌跡，我對未來的樂觀多於擔憂。"
+    }
+  ]
+}
